@@ -1,0 +1,33 @@
+# Environment & Virtual Env
+.env
+venv/
+env/
+ENV/
+*.env.local
+
+# Node modules & Frontend Build
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Databases & Uploads
+database/database.sqlite
+backend/uploads/
+*.sqlite
+*.sqlite3
+*.db
+
+# Temporary & Downloads
+mingit/
+mingit.zip
+*.log
+.DS_Store
+Thumbs.db
